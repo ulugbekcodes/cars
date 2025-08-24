@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-beasties-container>
+  <head>
+    <title>Angular</title>
+    <meta charset="UTF-8" />
+    <base href="/cars/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="styles.css"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript><link rel="stylesheet" href="styles.css" /></noscript>
+  </head>
+  <body>
+    <app-root>
+      <div class="loading-window">
+        <div class="car-loader">
+          <div class="strike"></div>
+          <div class="strike strike2"></div>
+          <div class="strike strike3"></div>
+          <div class="strike strike4"></div>
+          <div class="strike strike5"></div>
+          <div class="car-loader-detail spoiler"></div>
+          <div class="car-loader-detail back"></div>
+          <div class="car-loader-detail center1"></div>
+          <div class="car-loader-detail front"></div>
+          <div class="car-loader-detail wheel"></div>
+          <div class="car-loader-detail wheel wheel2"></div>
+        </div>
+      </div>
+    </app-root>
+    <script src="polyfills.js" type="module"></script>
+    <script src="main.js" type="module"></script>
+  </body>
+</html>
